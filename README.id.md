@@ -142,6 +142,9 @@ Dataset dan model sudah disimpan di repository agar server tidak melakukan train
 
 Klaim portofolio yang tepat adalah: **perbandingan pipeline klasifikasi multi-kelas yang reproducible pada dataset cuaca untuk pembelajaran**.
 
+## Streamlit
+- https://weatherclassification1.streamlit.app/
+
 ## Metadata Repository
 
 **Nama repository**
