@@ -159,6 +159,10 @@ Tests cover dataset schema, cleaning, feature engineering, input validation, IQR
 
 The correct portfolio claim is: **a reproducible comparison of multi-class classification pipelines on an instructional weather dataset**.
 
+## Streamlit
+- https://weatherclassification1.streamlit.app/
+
+
 ## Repository Metadata
 
 **Suggested repository name**
